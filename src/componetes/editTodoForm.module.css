@@ -1,0 +1,82 @@
+.editForm{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.editInput{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    background:#2f2f46;
+    color:white;
+    font-size:1rem;
+}
+
+.editInput:focus{
+    outline:none;
+    border:2px solid #60a5fa;
+}
+
+.estadoDisponible{
+    width: 70%;
+    margin: 0 auto;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    background:#158a40;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.estadoDisponible:hover{
+    filter:brightness(1.5);
+}
+
+.estadoAgotado{
+    width: 70%;
+    margin: 0 auto;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    background:#a52c2c;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.estadoAgotado:hover{
+    filter:brightness(1.5);
+}
+
+.botones{
+    display: flex;
+    gap: 5px;
+    width: 100%;
+}
+
+.saveBtn{
+    flex: 1;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    background:#02bb46;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.cancelBtn{
+    flex: 1;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    background:#ca4a4a;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+}

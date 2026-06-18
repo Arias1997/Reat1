@@ -1,0 +1,27 @@
+.titulo{
+    text-align: center;
+    font-size: 3rem;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 15px;
+    text-shadow: 0 4px 15px rgba(0, 0, 0, 0.527);
+}
+
+.subtitulo{
+    text-align:center;
+    color:white;
+    margin-bottom:30px;
+    text-shadow: 0 4px 5px rgba(0, 0, 0, 0.527);
+}
+
+.noteList{
+    list-style:none;
+    display:grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px,1fr));
+    gap:25px;
+    padding:0;
+}
+
+.pageContainer{
+    width:100%;
+}

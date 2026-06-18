@@ -1,0 +1,29 @@
+{
+  "notas": [
+    {
+      "id": "1",
+      "nombre": "Laptop HP 15",
+      "precio": 4500,
+      "categoria": "Laptop",
+      "imagen": "https://picsum.photos/300/200",
+      "disponible": true
+    },
+    {
+      "nombre": "Teclado gamer RGB",
+      "precio": 200,
+      "categoria": "Accesorios",
+      "imagen": "https://picsum.photos/301/200",
+      "disponible": true,
+      "id": "1fsw5o9kTp4"
+    },
+    {
+      "nombre": "Culer de Aluminio",
+      "precio": 350,
+      "categoria": "Accesorios",
+      "imagen": "https://picsum.photos/301/200",
+      "disponible": false,
+      "id": "AFgXbi1325A"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
